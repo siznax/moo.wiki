@@ -25,9 +25,4 @@ I'm putting a lot of effort into making the interface simple and intuitive, as w
 
 Enjoy your music.
 
-@siznax
-
-
-
-
-
+❤️ @siznax
