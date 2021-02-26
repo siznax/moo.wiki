@@ -1,8 +1,7 @@
-See [_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/) to learn how to properly install python. 
+See [_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/) to learn how to properly install python 3.
 
+### Mac OS X
 
-Mac OS X
---------
 
 1. Install **Apple Command Line Tools** to build python
 
