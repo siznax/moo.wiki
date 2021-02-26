@@ -1,6 +1,4 @@
-Welcome to the 🎷 ``moo`` wiki! 
-
-``moo`` is a simple and powerful browser music player for everyone. 
+🎷 ``moo`` is a simple and powerful browser music player for everyone. 
 
 ## Install
 
