@@ -1,4 +1,4 @@
-🎷 ``moo`` is a simple and powerful browser music player for everyone. [Why?](../Why)
+🎷 ``moo`` is a simple and powerful browser music player for everyone. [Why?](https://github.com/siznax/moo/wiki/Why)
 
 ## Install
 
