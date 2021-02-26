@@ -1,4 +1,4 @@
-Hidden under the _tracklist_  🔮
+🔮 Hidden under the _tracklist_
 
 * [encoder-version] [bitrate] 
 * [Safari] Apple Lossless <i>requires Safari</i>
