@@ -21,7 +21,7 @@ I want a player that:
 8. does not require the internet for playback
 9. does not try to sell or track me
 
-I'm aiming to make the interface simple and intuitive, as well as making the code understandable and maintainable. I'm happy to answer any questions and to hear what you love or hate about it.
+I'm aiming to make the interface simple and intuitive, and the code understandable and maintainable. I'm happy to answer any questions and to hear what you love or hate about it.
 
 Enjoy your music.
 
