@@ -5,6 +5,7 @@ Welcome to the 🎷 moo wiki!
 * [Startup](#startup)
 * [Hotkeys](#hotkeys)
 * [Track links](#track-links)
+* [Contribute](#contribute)
 
 ## Install
 
@@ -107,6 +108,10 @@ Hidden under the _tracklist_.
 * [MusicBrainz] Go to <a href="https://musicbrainz.org/" target="_blank">MusicBrainz</a> release
 * [YouTube] Go to <a href="https://youtube.com/" target="_blank">YouTube</a> video
 * [Web] Go to web link from media tag
+
+## Contribute
+
+
 
 
 @siznax
