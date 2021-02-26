@@ -3,6 +3,7 @@ Welcome to the 🎷 moo wiki!
 * [Config](#moo-config)
 * [Hotkeys](#moo-hotkeys)
 
+## Install
 
 1. Add your music folder (moo <tt>BASE</tt>) to 
    <a href="https://github.com/siznax/moo/blob/main/Moo/play/config.py">moo/Moo/play/config.py</a>:
@@ -25,19 +26,6 @@ Welcome to the 🎷 moo wiki!
      $ cd moo/Moo/play/static
      $ ln -s ${BASE} ./Moo
      ```
-4. Edit your configuration:
-
-    See [Config](#moo-config)
-
-5. Start the app:
-
-     ```
-     $ cd moo
-     $ ./play.sh
-     ```
-
-6. Visit `http://localhost:5000` in your browser
-
 
 ## moo Config
 
@@ -65,6 +53,19 @@ STATION_BUTTONS = {
    'KPOO': 'https://kpoo.com/',
 }
 ```
+
+## moo Startup
+
+5. Start the app:
+
+     ```
+     $ cd moo
+     $ ./play.sh
+     ```
+
+6. Visit `http://localhost:5000` in your browser
+
+
 
 
 ## moo Hotkeys
