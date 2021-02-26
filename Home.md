@@ -31,9 +31,7 @@ with the path to your music folder:
 
 ## Config
 
-Edit 
-[moo/Moo/play/config.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
-before first startup:
+Before first startup, modify the moo ``BASE`` with the path to _your music folder_ in [moo/Moo/play/config.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
 
     AUTHOR = 'siznax'
     PACKAGE = 'moo'
@@ -102,7 +100,6 @@ Hidden under the _tracklist_.
 
 #### Music service links
 
-* &#x2754; (Question mark) Show this help
 * [Discogs] Go to <a href="https://discogs.com/" target="_blank">Discogs</a> album
 * [Genius.com] Go to <a href="https://genius.com/" target="_blank">Genius.com</a> lyrics
 * [Internet Archive] Go to <a href="https://archive.org/" target="_blank">Internet Archive</a> search results
