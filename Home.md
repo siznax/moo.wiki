@@ -33,10 +33,9 @@ with the path to your music folder:
 ## Config
 
 Edit 
-[moo/Moo/playconfig.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
+[moo/Moo/play/config.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
 before first startup:
 
-     ```python
      AUTHOR = 'siznax'
      PACKAGE = 'moo'
      VERSION = '0.1'
@@ -57,7 +56,6 @@ before first startup:
          'KCSM': 'https://kcsm.org/',
          'KPOO': 'https://kpoo.com/',
      }
-     ```
 
 ## Startup
 
