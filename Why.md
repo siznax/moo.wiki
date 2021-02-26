@@ -17,7 +17,7 @@ I want a player that:
 3. is clear about what is currently playing and what I have that is related
 4. is readable on big screens from a distance
 5. has useful and intuitive keyboard shortcuts
-6. deep-links to more info about an artist, album, or song
+6. deep-links to more info about the artist, album, and song
 7. does not rely on unstable, overly complex software
 8. does not require the internet for playback
 9. does not try to sell or track me
