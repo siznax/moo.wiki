@@ -5,7 +5,7 @@
 
 ``moo`` is the music player I've always wanted.
 
-Like many people, I've been using command line music players, WinAmp, iTunes, Pandora, Soundbird, Rdio and more to listen to music on computers for years. The most frustrating thing about them is their complexity. Most music players want to index, analyze, and organize your files, and offer endless features and add-ons that focus on selling _you_ one song at a time.
+Like many people, I've been using command line music players, WinAmp, iTunes, Pandora, Songbird, Rdio and more to listen to music on computers for years. The most frustrating thing about them is their complexity. Most music players want to index, analyze, and organize your files, and offer endless features and add-ons that focus on selling _you_ one song at a time.
 
 Browser technology and web standards have come a long way in support of this, and most music players now are really just streaming interfaces that push ads and track you as you listen. They do not handle pre-album era or [classical music](https://github.com/siznax/moo/wiki/Nested-tracklists) well. They have no incentive to help you enjoy the music you already have. They focus on songs not albums. They focus on you not your music.
 
