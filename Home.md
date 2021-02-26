@@ -8,7 +8,7 @@
      $ git clone https://github.com/siznax/moo.git
      ```
 
-2. Point ``BASE`` to your music folder (at any level)
+2. Point ``BASE`` to your music folder (at any level) in
    <a href="https://github.com/siznax/moo/blob/main/Moo/play/config.py">moo/Moo/play/config.py</a>
 
 
@@ -22,7 +22,6 @@
      $ cd moo/Moo/play/static
      $ ln -s ${BASE} ./Moo
      ```
-
 
 ## Start ``moo``
 
