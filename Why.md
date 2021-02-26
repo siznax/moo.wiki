@@ -1,4 +1,4 @@
-_“Look up in the mirror like, Damn she the one. That bitch in the mirror like, Yeah I'm in love.”_
+> _“Look up in the mirror like, Damn she the one. That bitch in the mirror like, Yeah I'm in love.”_
 —Lizzo
 
 ``moo`` is the music player I've always wanted.
