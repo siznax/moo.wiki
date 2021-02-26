@@ -9,9 +9,9 @@ Further reading
 * <a href="https://developer.mozilla.org/en-US/docs/Web/Guide/Audio_and_video_delivery/Cross-browser_audio_basics">Cross-browser audio basics</a>
 * <a href="https://emojipedia.org/">Emojipedia</a>
 * Flask
-    - <a href="https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask.before_request">before_request(f)</a>
     - <a href="https://flask.palletsprojects.com/en/1.1.x/quickstart/#cookies">Cookies</a>
     - <a href="https://flask.palletsprojects.com/en/1.1.x/patterns/viewdecorators/">View Decorators</a>
+    - <a href="https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask.before_request">before_request(f)</a>
 * Jinja <a href="https://jinja.palletsprojects.com/en/2.11.x/templates/#">Template Reference</a>
 * <a href="https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references">List of HTML entities</a>
 * <a href="https://en.wikipedia.org/wiki/Web_colors">Web colors</a>
