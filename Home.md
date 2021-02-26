@@ -1,5 +1,36 @@
 Welcome to the 🎷 moo wiki!
 
+* [Config](#moo-config)
+* [Hotkeys](#moo-hotkeys)
+
+## moo Config
+
+Edit [moo/Moo/playconfig.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py) before first startup:
+
+```python
+AUTHOR = 'siznax'
+PACKAGE = 'moo'
+VERSION = '0.1'
+WWW = 'https://github.com/siznax/moo'
+
+BASE = '/Users/steve/Music'
+
+ARTIST_BUTTONS = {
+    'Miles': 'Miles Davis',
+    'Fela': 'Fela Kuti',
+    'Mariem': 'Mariem Hassan'
+}
+
+GENRE_BUTTONS = ['Jazz', 'Funk', 'Blues']
+
+STATION_BUTTONS = {
+   'KALW': 'https://www.kalw.org/'
+   'KCSM': 'https://kcsm.org/',
+   'KPOO': 'https://kpoo.com/',
+}
+```
+
+
 ## moo Hotkeys
 
 See
