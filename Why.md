@@ -1,5 +1,5 @@
-> _“Look up in the mirror like, Damn she the one. That bitch in the mirror like, Yeah I'm in love.”_
-—Lizzo
+> “Look up in the mirror like, Damn she the one. That bitch in the mirror like, Yeah I'm in love.”
+> —Lizzo
 
 ``moo`` is the music player I've always wanted.
 
