@@ -3,6 +3,42 @@ Welcome to the 🎷 moo wiki!
 * [Config](#moo-config)
 * [Hotkeys](#moo-hotkeys)
 
+
+1. Add your music folder (moo <tt>BASE</tt>) to 
+   <a href="https://github.com/siznax/moo/blob/main/Moo/play/config.py">moo/Moo/play/config.py</a>:
+
+     ```
+     Moo/play/config.py:
+
+     BASE ='/Users/steve/Music'
+     ```
+
+2. Clone the app:
+
+     ```
+     $ git clone https://github.com/siznax/moo.git
+     ```
+
+3. Link your music folder:
+
+     ```
+     $ cd moo/Moo/play/static
+     $ ln -s ${BASE} ./Moo
+     ```
+4. Edit your configuration:
+
+    See [Config](#moo-config)
+
+5. Start the app:
+
+     ```
+     $ cd moo
+     $ ./play.sh
+     ```
+
+6. Visit `http://localhost:5000` in your browser
+
+
 ## moo Config
 
 Edit [moo/Moo/playconfig.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py) before first startup:
