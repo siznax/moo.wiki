@@ -2,10 +2,6 @@ Welcome to the 🎷 ``moo`` wiki!
 
 ``moo`` is a simple and powerful browser music player for everyone. 
 
-* [Install](#install)
-* [Startup](#startup)
-* [Keyboard shortcuts](#keyboard-shortcuts)
-
 ## Install
 
 1. Open a shell and clone ``moo``
