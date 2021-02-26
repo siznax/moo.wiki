@@ -56,6 +56,3 @@ for details.
 * ``down`` play next track
 * ``right`` play next track
 * ``left`` play previous track
-
-
-@siznax
