@@ -1,6 +1,8 @@
 Welcome to the 🎷 moo wiki!
 
-* [Config](#moo-config)
+* [Install](#install)
+* [Config](#config)
+* [Startup](#startup)
 * [Hotkeys](#moo-hotkeys)
 
 ## Install
@@ -27,7 +29,7 @@ Welcome to the 🎷 moo wiki!
      $ ln -s ${BASE} ./Moo
      ```
 
-## moo Config
+## Config
 
 Edit [moo/Moo/playconfig.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py) before first startup:
 
@@ -54,7 +56,7 @@ STATION_BUTTONS = {
 }
 ```
 
-## moo Startup
+## Startup
 
 5. Start the app:
 
@@ -66,9 +68,7 @@ STATION_BUTTONS = {
 6. Visit `http://localhost:5000` in your browser
 
 
-
-
-## moo Hotkeys
+## Hotkeys
 
 See
 [moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/\
@@ -108,3 +108,5 @@ _Rendered under tracklist_
 * [YouTube] Go to <a href="https://youtube.com/" target="_blank">YouTube</a> video
 * [Web] Go to web link from media tag
 
+
+@siznax
