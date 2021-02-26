@@ -5,3 +5,7 @@ Hidden under the _tracklist_  🔮
 * [FFmpeg] Encoded by <a href="https://ffmpeg.org" target="_blank">FFmpeg</a>
 * [iTunes] Encoded by iTunes or <a href="https://music.apple.com/">whatever</a>
 * [LAME] Encoded by <a href="https://lame.sourceforge.io/" target="_blank">LAME</a>
+
+See [moo/Moo/play/templates/tracklist-links.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/tracklist-links.html)
+
+![](https://github.com/siznax/moo/raw/main/Moo/img/codec-links.png)
