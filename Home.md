@@ -1,4 +1,4 @@
-Welcome to the 🎷 moo wiki! 
+Welcome to the 🎷 ``moo`` wiki! 
 
 ``moo`` is a browser music player for everyone. 
 
