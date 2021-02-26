@@ -16,7 +16,7 @@
      BASE ='/Users/steve/Music'
      ```
 
-3. Create a symbolic link your music folder in ``moo``
+3. Create a symbolic link to your music for ``moo``
 
      ```shell
      $ cd moo/Moo/play/static
