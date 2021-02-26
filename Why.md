@@ -14,7 +14,7 @@ I want a player that:
 1. shows me all my music plainly
 2. plays all my music formats
 3. is clear about what is currently playing and what I have that is related
-4. looks good in full-screen on big screens from a distance
+4. is readable on big screens from a distance
 5. has useful and intuitive keyboard shortcuts
 6. deep-links to more info about an artist, album, or song
 7. does not rely on unstable, overly complex software
