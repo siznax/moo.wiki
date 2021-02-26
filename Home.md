@@ -3,7 +3,8 @@ Welcome to the 🎷 moo wiki!
 * [Install](#install)
 * [Config](#config)
 * [Startup](#startup)
-* [Hotkeys](#moo-hotkeys)
+* [Hotkeys](#hotkeys)
+* [Track links](#track-links)
 
 ## Install
 
