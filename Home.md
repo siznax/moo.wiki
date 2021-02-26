@@ -32,12 +32,12 @@ Welcome to the 🎷 ``moo`` wiki!
 
 ## Start ``moo``
 
-    Run [moo/play.sh](https://github.com/siznax/moo/blob/main/play.sh)
+Run [moo/play.sh](https://github.com/siznax/moo/blob/main/play.sh)
 
-     ```shell
-     $ cd moo
-     $ ./play.sh
-     ```
+```shell
+$ cd moo
+$ ./play.sh
+```
 
 Visit http://localhost:5000 in your browser
 
