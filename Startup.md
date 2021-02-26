@@ -1,4 +1,4 @@
-Execute the ``moo/play.sh`` shell script.
+Execute the [moo/play.sh](https://github.com/siznax/moo/blob/main/play.sh) shell script.
 
 ```python
 export FLASK_APP=Moo/play/app.py
