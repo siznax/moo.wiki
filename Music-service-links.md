@@ -1,4 +1,4 @@
-Hidden under the _tracklist_  🔮
+🔮 Hidden under the _tracklist_
 
 * [Discogs] Go to <a href="https://discogs.com/" target="_blank">Discogs</a> album
 * [Genius.com] Go to <a href="https://genius.com/" target="_blank">Genius.com</a> lyrics
