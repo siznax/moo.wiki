@@ -2,7 +2,7 @@ Welcome to the 🎷 moo wiki!
 
 * [Install](#install)
 * [Startup](#startup)
-* [Hotkeys](#hotkeys)
+* [Keyboard shortcuts](#keyboard-shortcuts)
 
 ## Install
 
@@ -40,9 +40,7 @@ with the path to your music folder:
 2. Visit http://localhost:5000 in your browser
 
 
-## Hotkeys
-
-### Keyboard shortcuts
+## Keyboard shortcuts
 
 See
 [moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/audio.js)
