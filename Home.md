@@ -1,1 +1,1 @@
-Welcome to the moo wiki!
+Welcome to the 🎷 moo wiki!
