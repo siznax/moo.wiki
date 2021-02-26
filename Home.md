@@ -1,7 +1,6 @@
 Welcome to the 🎷 moo wiki!
 
 * [Install](#install)
-* [Config](#config)
 * [Startup](#startup)
 * [Hotkeys](#hotkeys)
 * [Track links](#track-links)
@@ -29,31 +28,6 @@ with the path to your music folder:
      $ ln -s ${BASE} ./Moo
      ```
 
-## Config
-
-Before first startup, modify the moo ``BASE`` with the path to _your music folder_ in [moo/Moo/play/config.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
-
-    AUTHOR = 'siznax'
-    PACKAGE = 'moo'
-    VERSION = '0.1'
-    WWW = 'https://github.com/siznax/moo'
-
-    BASE = '/Users/steve/Music'
-
-    ARTIST_BUTTONS = {
-        'Miles': 'Miles Davis',
-        'Fela': 'Fela Kuti',
-        'Mariem': 'Mariem Hassan'
-    }
-
-    GENRE_BUTTONS = ['Jazz', 'Funk', 'Blues']
-
-    STATION_BUTTONS = {
-        'KALW': 'https://www.kalw.org/'
-        'KCSM': 'https://kcsm.org/',
-        'KPOO': 'https://kpoo.com/',
-    }
-
 
 ## Startup
 
@@ -69,11 +43,11 @@ Before first startup, modify the moo ``BASE`` with the path to _your music folde
 
 ## Hotkeys
 
+### Keyboard shortcuts
+
 See
 [moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/audio.js)
 for details.
-
-### Keyboard shortcuts
 
 * ``0`` play track 10
 * ``1-9`` play track 1-9
