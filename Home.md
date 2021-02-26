@@ -36,6 +36,7 @@ Edit
 [moo/Moo/play/config.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
 before first startup:
 
+     ```python
      AUTHOR = 'siznax'
      PACKAGE = 'moo'
      VERSION = '0.1'
