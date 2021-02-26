@@ -9,71 +9,73 @@ Welcome to the 🎷 moo wiki!
 
 ## Install
 
-1. Add your music folder (moo <tt>BASE</tt>) to 
-   <a href="https://github.com/siznax/moo/blob/main/Moo/play/config.py">moo/Moo/play/config.py</a>:
+1. Modify the moo ``BASE`` in 
+<a href="https://github.com/siznax/moo/blob/main/Moo/play/config.py">moo/Moo/play/config.py</a>
+with the path to your music folder:
 
-     ```
-     Moo/play/config.py:
-
+     ```python
      BASE ='/Users/steve/Music'
      ```
 
 2. Clone the app:
 
-     ```
+     ```shell
      $ git clone https://github.com/siznax/moo.git
      ```
 
 3. Link your music folder:
 
-     ```
+     ```shell
      $ cd moo/Moo/play/static
      $ ln -s ${BASE} ./Moo
      ```
 
 ## Config
 
-Edit [moo/Moo/playconfig.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py) before first startup:
+Edit 
+[moo/Moo/playconfig.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
+before first startup:
 
-```python
-AUTHOR = 'siznax'
-PACKAGE = 'moo'
-VERSION = '0.1'
-WWW = 'https://github.com/siznax/moo'
+     ```python
+     AUTHOR = 'siznax'
+     PACKAGE = 'moo'
+     VERSION = '0.1'
+     WWW = 'https://github.com/siznax/moo'
 
-BASE = '/Users/steve/Music'
+     BASE = '/Users/steve/Music'
 
-ARTIST_BUTTONS = {
-    'Miles': 'Miles Davis',
-    'Fela': 'Fela Kuti',
-    'Mariem': 'Mariem Hassan'
-}
+     ARTIST_BUTTONS = {
+         'Miles': 'Miles Davis',
+         'Fela': 'Fela Kuti',
+         'Mariem': 'Mariem Hassan'
+     }
 
-GENRE_BUTTONS = ['Jazz', 'Funk', 'Blues']
+     GENRE_BUTTONS = ['Jazz', 'Funk', 'Blues']
 
-STATION_BUTTONS = {
-   'KALW': 'https://www.kalw.org/'
-   'KCSM': 'https://kcsm.org/',
-   'KPOO': 'https://kpoo.com/',
-}
-```
+     STATION_BUTTONS = {
+         'KALW': 'https://www.kalw.org/'
+         'KCSM': 'https://kcsm.org/',
+         'KPOO': 'https://kpoo.com/',
+     }
+     ```
 
 ## Startup
 
 1. Run [moo/play.sh](https://github.com/siznax/moo/blob/main/play.sh)
 
-     ```
+     ```shell
      $ cd moo
      $ ./play.sh
      ```
 
-1. Visit http://localhost:5000 in your browser
+2. Visit http://localhost:5000 in your browser
 
 
 ## Hotkeys
 
 See
-[moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/audio.js) for details.
+[moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/audio.js)
+for details.
 
 ### Keyboard shortcuts
 
@@ -112,7 +114,7 @@ Hidden under the _tracklist_.
 
 ## Contribute
 
-See [_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/) to learn how to properly install python. 
+See [_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/) to learn how to properly install python 3.
 
 ### Mac OS X
 
