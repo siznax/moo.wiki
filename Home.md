@@ -58,21 +58,20 @@ STATION_BUTTONS = {
 
 ## Startup
 
-5. Start the app:
+1. Run [moo/play.sh](https://github.com/siznax/moo/blob/main/play.sh)
 
      ```
      $ cd moo
      $ ./play.sh
      ```
 
-6. Visit `http://localhost:5000` in your browser
+1. Visit http://localhost:5000 in your browser
 
 
 ## Hotkeys
 
 See
-[moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/\
-audio.js)
+[moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/audio.js) for details.
 
 ### Keyboard shortcuts
 
@@ -87,9 +86,11 @@ audio.js)
 * ``right`` play next track
 * ``left`` play previous track
 
-### Encoder/codec
+## Track links
 
-_Rendered under tracklist_
+Hidden under the _tracklist_.
+
+### Encoder/codec
 
 * [Safari] Apple Lossless <i>requires Safari</i>
 * [FFmpeg] Encoded by <a href="https://ffmpeg.org" target="_blank">FFmpeg</a>
@@ -97,8 +98,6 @@ _Rendered under tracklist_
 * [LAME] Encoded by <a href="https://lame.sourceforge.io/" target="_blank">LAME</a>
 
 ### Track Links
-
-_Rendered under tracklist_
 
 * &#x2754; (Question mark) Show this help
 * [Discogs] Go to <a href="https://discogs.com/" target="_blank">Discogs</a> album
