@@ -1,5 +1,7 @@
 🎷 ``moo`` is a simple and powerful browser music player for everyone. [Why?](https://github.com/siznax/moo/wiki/Why)
 
+Requires [Python 3](https://github.com/siznax/moo/wiki/Contribute) 🐍
+
 ## Install
 
 1. Open a shell and clone ``moo``
