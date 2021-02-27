@@ -10,6 +10,6 @@ See
 * &#x23ED; U+23ED Next Track Button - link to next track (``emoji.next``)
 * &#x23EE; U+23EE Last Track Button - link to previous track (``emoji.prev``)
 * &#x2606; U+2606 White Star - album or track _star_ button (``emoji.star``)
-* &#x2662; U+2661 White Heart Suit - album or track _heart_ button (``emoji.heart``)
+* &#x2661; U+2661 White Heart Suit - album or track _heart_ button (``emoji.heart``)
 * &#x2754; U+2754 White question mark - link to documentation (``emoji.help``)
 * &#x2B50; U+2B50 Star - album or track has been _starred_ (``emoji.starred``)
