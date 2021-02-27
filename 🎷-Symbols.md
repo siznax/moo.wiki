@@ -1,0 +1,15 @@
+See
+[moo/Moo/play/lib.EMOJI](https://github.com/siznax/moo/blob/main/Moo/play/lib.py")
+
+* &#x1F3B2; U+1F3B2 Game die - link to random album (``emoji.random``)
+* &#x1F3B5; U+1F3B5 Musical note - link to _base_ index (``emoji.base``)
+* &#x1F3B7; U+1F3B7 Saxophone - app icon, link to album covers (``emoji.app``)
+* &#x1F49C; U+1F49C Purple Heart - album or track has been _hearted_ (``emoji.hearted``)
+* &#x1F62D; U+1F62D Loudly Crying Face - 404 Page not found (``emoji.notfound``)
+* &#x1F6AB; U+1F6AB Prohibited - link to albums missing metadata (``emoji.none``)
+* &#x23ED; U+23ED Next Track Button - link to next track (``emoji.next``)
+* &#x23EE; U+23EE Last Track Button - link to previous track (``emoji.prev``)
+* &#x2606; U+2606 White Star - album or track _star_ button (``emoji.star``)
+* &#x2662; U+2661 White Heart Suit - album or track _heart_ button (``emoji.heart``)
+* &#x2754; U+2754 White question mark - link to documentation (``emoji.help``)
+* &#x2B50; U+2B50 Star - album or track has been _starred_ (``emoji.starred``)
