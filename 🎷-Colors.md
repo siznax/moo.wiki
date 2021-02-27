@@ -26,8 +26,8 @@ used unless you add style to:
 
 Reserved color classes (used throughout ``moo`` templates)
 
-* ``.bg-`` - element ``background-color:`` classes
-* ``.clr-`` - font ``color:`` classes
+* ``.bg-*`` element ``background-color:`` classes
+* ``.clr-*`` font ``color:`` classes
 
 
 Example custom color classes (``custom-dark.css``)
