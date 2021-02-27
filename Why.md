@@ -4,7 +4,7 @@
 > That bitch in the mirror like, Yeah I'm in love.”    
 > —Lizzo
 
-``moo`` is the music player I've always wanted.
+🎷 ``moo`` is the music player I've always wanted.
 
 Like many people, I've been using command line music players, WinAmp, iTunes, Pandora, Songbird, Rdio and more to listen to music on computers for years. The most frustrating thing about them is their complexity. Most music players want to index, analyze, and organize your files, and offer endless features and add-ons that focus on selling _you_ one song at a time.
 
