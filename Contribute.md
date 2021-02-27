@@ -1,4 +1,11 @@
-See [_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/) to learn how to properly install Python 3.
+```shell
+$ which python3
+/usr/local/bin/python3
+```
+
+If you do not have ``python3`` installed anywhere, see 
+[_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/)
+to learn how to properly install Python 3.
 
 ### Mac OS X
 
