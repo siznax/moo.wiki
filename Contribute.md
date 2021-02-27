@@ -1,4 +1,4 @@
-See [_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/) to learn how to properly install python 3.
+See [_The Hitch-Hiker's Guide To Python_](https://docs.python-guide.org/starting/installation/) to learn how to properly install Python 3.
 
 ### Mac OS X
 
