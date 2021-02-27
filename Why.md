@@ -18,9 +18,10 @@ We need a music player that:
 4. is readable on big screens from a distance (for to party with)
 5. has useful and intuitive keyboard shortcuts
 6. deep links to more info about the artist, album, and song
-7. does not rely on unstable, overly complex software
-8. does not require the internet for playback
-9. does not try to sell or track us
+7. does not try to rearrange or modify our music files
+8. does not rely on unstable, overly complex software
+9. does not require the internet for playback
+0. does not try to sell or track us
 
 I'm aiming to make the interface simple and intuitive, and the code understandable and maintainable. I'm happy to answer any questions, hear what you love or hate about it, or help you get up to speed to [contribute](https://github.com/siznax/moo/wiki/Contribute) to the project.
 
