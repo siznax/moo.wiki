@@ -7,6 +7,5 @@
 * [LAME] Encoded by <a href="https://lame.sourceforge.io/" target="_blank">LAME</a>
 * [XLD] Encoded by <a href="https://sourceforge.net/projects/xld/" target="_blank">X Lossless Decoder</a>
 
-See [moo/Moo/play/templates/tracklist-links.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/tracklist-links.html)
+See [moo/Moo/play/templates/tracklist-encoding.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/tracklist-encoding.html)
 
-![](https://github.com/siznax/moo/raw/main/Moo/img/codec-links.png)
