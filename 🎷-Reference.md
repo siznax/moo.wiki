@@ -24,5 +24,5 @@ Persistent data
 * **hearts** - persistent list of "hearted" albums and tracks (flat ``file``)
 * **history** - persistent map of tracks and played count (JSON ``file``)
 * **settings** - persistent option values (browser ``cookie``)
-* **stars** - persistent list of "starred" albums and tracks (``file``)
+* **stars** - persistent list of "starred" albums and tracks (flat ``file``)
 * **videos** - persistent map of album or artist video URLs (JSON ``file``)
