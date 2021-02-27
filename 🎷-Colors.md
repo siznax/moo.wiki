@@ -38,10 +38,9 @@ Example custom color classes (``custom-dark.css``)
  
     1: rgb(36,36,36)    <= background
     2: rgb(76,76,76)    <= slider-right
-    3: rgb(68,68,68)    <= slider-left
-    4: rgb(78,78,78)    <= time remaining
-    5: rgb(114,114,114) <= play button
-    6: rgb(128,128,128) <= track position
+    3: rgb(135,135,135) <= slider-left
+    4: rgb(156,156,156) <= time remaining
+    5: rgb(227,227,227) <= play button
 */
 
 .bg-1 { background-color: rgb(36,36,36);    }
