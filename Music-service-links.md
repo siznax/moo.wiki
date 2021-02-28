@@ -19,7 +19,7 @@ See [moo/Moo/play/templates/tracklist-links.html](https://github.com/siznax/moo/
 
 Internet Archive
 
-* [High Fidelity Emporium](https://archive.org/details/hifidelity)
+* [The High Fidelity Emporium and Orchestrion](https://archive.org/details/hifidelity)
 * [Motion picture music](https://archive.org/search.php?query=subject%3A%22Motion+picture+music%22&sort=-week)
 * [Recycled Records](https://archive.org/details/recycledrecords)
 * [Unlocked Recordings](https://archive.org/details/unlockedrecordings)
