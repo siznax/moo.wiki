@@ -1,5 +1,3 @@
-Discover more music
-
 * [Alternative Tentacles Records](https://alternativetentacles.com/)
 * [Arhoolie Records](https://folkways.si.edu/arhoolie)
 * [Bandcamp](https://bandcamp.com)
