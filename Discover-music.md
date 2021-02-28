@@ -3,9 +3,13 @@
 * [Bandcamp](https://bandcamp.com)
 * [Fat Possum Records](https://fatpossum.com/)
 * [Flightless Records](https://flightlessrecords.com/)
+* Ken Burns [Country](https://www.pbs.org/kenburns/country-music/)
+* Ken Burns [Jazz](https://www.pbs.org/kenburns/jazz/)
+* Martin Scorcese Presents [The Blues](https://www.pbs.org/theblues/)
 * [KCSM](https://kcsm.org) Jazz 91
 * [KEXP](https://kexp.org) Seattle
 * [NPR Music](https://www.npr.org/music)
+* PBS [American Masters](https://www.pbs.org/wnet/americanmasters/)
 * [Soma FM](https://somafm.com)
 * [The Needle Drop](https://www.theneedledrop.com/)
 * [The Vinyl Factory](https://thevinylfactory.com/)
