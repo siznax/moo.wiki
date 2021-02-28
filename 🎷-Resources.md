@@ -2,7 +2,6 @@
 * <a href="https://flask.palletsprojects.com/">Flask</a> application framework
 * <a href="https://jinja.palletsprojects.com/en/2.11.x/">Jinja2</a> templating engine
 * <a href="https://mutagen.readthedocs.io/">mutagen</a> media tag interface
-* <a href="https://github.com/iki/unidecode">unidecode</a> unicode transliteration (for search)
 
 Further reading
 
