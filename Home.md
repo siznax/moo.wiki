@@ -10,15 +10,26 @@
      $ git clone https://github.com/siznax/moo.git
      ```
 
-2. Point ``BASE`` to your music folder (at any level) in
+2. Install ``moo`` dependencies
+
+     ```shell
+     $ cd moo
+     $ python3 setup.py
+     ```
+
+3. Set ``BASE`` to your music folder (at any level) in
    <a href="https://github.com/siznax/moo/blob/main/Moo/play/config.py">moo/Moo/play/config.py</a>
 
+     ```shell
+     $ cd Moo/play
+     # edit config.py
+     ```
 
      ```python
      BASE ='/Users/steve/Music'
      ```
 
-3. Create a symbolic link to your music for ``moo``
+4. Create a symbolic link to your music for ``moo``
 
      ```shell
      $ cd moo/Moo/play/static
