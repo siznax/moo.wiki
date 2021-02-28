@@ -12,9 +12,11 @@
 * [NPR Music](https://www.npr.org/music)
 * PBS [American Masters](https://www.pbs.org/wnet/americanmasters/)
 * [Soma FM](https://somafm.com)
+* [Sub Pop Records](https://www.subpop.com/)
 * [The Needle Drop](https://www.theneedledrop.com/)
 * [The Vinyl Factory](https://thevinylfactory.com/)
 * [Worldcat](https://www.worldcat.org/)
+* You local libraries
 
 Internet Archive
 
