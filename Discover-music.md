@@ -12,6 +12,7 @@
 * [KCSM](https://kcsm.org) Jazz 91
 * [KEXP](https://kexp.org) Seattle
 * Martin Scorcese Presents [The Blues](https://www.pbs.org/theblues/)
+* [New Sounds](https://www.newsounds.org/) &#x2728;
 * NPR [Music](https://www.npr.org/music)
 * NPR [Music Radio](https://www.npr.org/music/radio)
 * [Outside Lands](https://www.sfoutsidelands.com/)
