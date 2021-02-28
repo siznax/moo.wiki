@@ -22,6 +22,7 @@
 * [Soma FM](https://somafm.com)
 * [Sub Pop Records](https://www.subpop.com/)
 * [SXSW](https://www.sxsw.com/festivals/music/)
+* [The Funk](https://georgeclinton.com/news/)
 * [The Needle Drop](https://www.theneedledrop.com/)
 * [The Vinyl Factory](https://thevinylfactory.com/)
 * [Worldcat](https://www.worldcat.org/)
