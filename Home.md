@@ -2,6 +2,8 @@
 
 🐍 requires [Python 3](https://github.com/siznax/moo/wiki/Contribute)
 
+Follow [@mooznax](https://twitter.com/mooznax) for screen caps
+
 ## Install
 
 1. Open a shell and clone ``moo``
