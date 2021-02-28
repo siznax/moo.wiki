@@ -32,7 +32,7 @@
 4. Create a symbolic link to your music for ``moo``
 
      ```shell
-     $ cd moo/Moo/play/static
+     $ cd static
      $ ln -s ${BASE} ./Moo
      ```
 
