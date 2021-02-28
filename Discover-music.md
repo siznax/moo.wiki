@@ -11,7 +11,7 @@
 * [KEXP](https://kexp.org) Seattle
 * Martin Scorcese Presents [The Blues](https://www.pbs.org/theblues/)
 * NPR [Music](https://www.npr.org/music)
-* NPR [Radio](https://www.npr.org/music/radio)
+* NPR [Music Radio](https://www.npr.org/music/radio)
 * [Outside Lands](https://www.sfoutsidelands.com/)
 * PBS [American Masters](https://www.pbs.org/wnet/americanmasters/)
 * [Soma FM](https://somafm.com)
