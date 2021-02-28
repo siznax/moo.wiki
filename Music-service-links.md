@@ -9,6 +9,10 @@
 
 See [moo/Moo/play/templates/tracklist-links.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/tracklist-links.html)
 
+![tracklist-links snap](https://github.com/siznax/moo/raw/main/Moo/img/track-links.png)
+
+More music
+
 * [Alternative Tentacles Records](https://alternativetentacles.com/)
 * [Arhoolie Records](https://folkways.si.edu/arhoolie)
 * [Bandcamp](https://bandcamp.com)
