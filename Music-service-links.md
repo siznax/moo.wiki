@@ -11,15 +11,16 @@ See [moo/Moo/play/templates/tracklist-links.html](https://github.com/siznax/moo/
 
 * [Alternative Tentacles Records](https://alternativetentacles.com/)
 * [Arhoolie Records](https://folkways.si.edu/arhoolie)
-* [Fat Possum Records]()
-* [Flightless Records]()
 * [Bandcamp](https://bandcamp.com)
+* [Fat Possum Records](https://fatpossum.com/)
+* [Flightless Records](https://flightlessrecords.com/)
 * [KEXP](https://kexp.org) Seattle
 * [Soma FM](https://soma.fm)
-* [Unlocked Recordings](https://archive.org/details/unlockedrecordings)
 
 Internet Archive
 
+* [High Fidelity Emporium](https://archive.org/details/hifidelity)
 * [Motion picture music](https://archive.org/search.php?query=subject%3A%22Motion+picture+music%22&sort=-week)
-* [Vinyl records](https://archive.org/search.php?query=subject%3A%22vinyl+records%22&sort=-week)
 * [Recycled Records](https://archive.org/details/recycledrecords)
+* [Unlocked Recordings](https://archive.org/details/unlockedrecordings)
+* [Vinyl records](https://archive.org/search.php?query=subject%3A%22vinyl+records%22&sort=-week)
