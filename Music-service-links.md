@@ -9,5 +9,7 @@
 
 See [moo/Moo/play/templates/tracklist-links.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/tracklist-links.html)
 
+Internet Archive
 
-![](https://github.com/siznax/moo/raw/main/Moo/img/codec-links.png)
+* [Motion picture music](https://archive.org/search.php?query=subject%3A%22Motion+picture+music%22&sort=-week)
+* [Vinyl records]()
