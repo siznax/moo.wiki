@@ -9,3 +9,4 @@
 
 See [moo/Moo/play/templates/tracklist-encoding.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/tracklist-encoding.html)
 
+![track-encoding snap](https://github.com/siznax/moo/raw/main/Moo/img/track-encoding.png)
