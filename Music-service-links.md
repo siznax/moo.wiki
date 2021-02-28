@@ -9,7 +9,13 @@
 
 See [moo/Moo/play/templates/tracklist-links.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/tracklist-links.html)
 
+* [Bandcamp](https://bandcamp.com)
+* [KEXP](https://kexp.org) Seattle
+* [Soma FM](https://soma.fm)
+* 
+
 Internet Archive
 
 * [Motion picture music](https://archive.org/search.php?query=subject%3A%22Motion+picture+music%22&sort=-week)
-* [Vinyl records]()
+* [Vinyl records](https://archive.org/search.php?query=subject%3A%22vinyl+records%22&sort=-week)
+* [Recycled Records](https://archive.org/details/recycledrecords)
