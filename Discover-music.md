@@ -13,6 +13,7 @@
 * [KEXP](https://kexp.org) Seattle
 * Martin Scorcese Presents [The Blues](https://www.pbs.org/theblues/)
 * [New Sounds](https://www.newsounds.org/) &#x2728;
+* [New Standards](https://www.wnyc.org/shows/new-standards/)
 * NPR [Music](https://www.npr.org/music)
 * NPR [Music Radio](https://www.npr.org/music/radio)
 * [Outside Lands](https://www.sfoutsidelands.com/)
