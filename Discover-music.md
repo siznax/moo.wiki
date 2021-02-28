@@ -23,7 +23,7 @@
 * [The Vinyl Factory](https://thevinylfactory.com/)
 * [Worldcat](https://www.worldcat.org/)
 * [WQXR](https://www.wqxr.org/) Classical
-* You local libraries
+* Your local libraries
 
 Internet Archive
 
