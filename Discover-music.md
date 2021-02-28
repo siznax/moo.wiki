@@ -7,6 +7,7 @@
 * [Jazz At Lincoln Center](https://jazz.org/)
 * Ken Burns [Country](https://www.pbs.org/kenburns/country-music/)
 * Ken Burns [Jazz](https://www.pbs.org/kenburns/jazz/)
+* KCRW [Eclectic24](https://www.kcrw.com/music/shows/eclectic24)
 * [KCSM](https://kcsm.org) Jazz 91
 * [KEXP](https://kexp.org) Seattle
 * Martin Scorcese Presents [The Blues](https://www.pbs.org/theblues/)
