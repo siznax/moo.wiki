@@ -22,6 +22,7 @@ Internet Archive
 
 * [The High Fidelity Emporium and Orchestrion](https://archive.org/details/hifidelity)
 * [Internet records](https://archive.org/details/what_cd)
+* [eTree](https://archive.org/details/etree) - Live Music Archive
 * [Motion picture music](https://archive.org/search.php?query=subject%3A%22Motion+picture+music%22&sort=-week)
 * [Recycled Records](https://archive.org/details/recycledrecords)
 * [Unlocked Recordings](https://archive.org/details/unlockedrecordings)
