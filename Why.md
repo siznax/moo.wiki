@@ -1,7 +1,9 @@
 ![Damn, she the one](https://github.com/siznax/moo/raw/main/Moo/img/why.png)
 
-> “Look up in the mirror like, Damn she the one.    
-> That bitch in the mirror like, Yeah I'm in love.”    
+> “Look up in the mirror like     
+>     Damn she the one.    
+> That bitch in the mirror like     
+>     Yeah I'm in love.”    
 > —Lizzo
 
 🎷 ``moo`` is the music player I've always wanted.
