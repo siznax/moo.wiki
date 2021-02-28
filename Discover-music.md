@@ -5,7 +5,7 @@
 * [Flightless Records](https://flightlessrecords.com/)
 * [KEXP](https://kexp.org) Seattle
 * [NPR Music](https://www.npr.org/music)
-* [Soma FM](https://soma.fm)
+* [Soma FM](https://somafm.com)
 * [The Needle Drop](https://www.theneedledrop.com/)
 * [The Vinyl Factory](https://thevinylfactory.com/)
 * [Worldcat](https://www.worldcat.org/)
