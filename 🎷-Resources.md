@@ -12,6 +12,7 @@ Further reading
     - <a href="https://flask.palletsprojects.com/en/1.1.x/quickstart/#cookies">Cookies</a>
     - <a href="https://flask.palletsprojects.com/en/1.1.x/patterns/viewdecorators/">View Decorators</a>
     - <a href="https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask.before_request">before_request(f)</a>
+* [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 * Jinja <a href="https://jinja.palletsprojects.com/en/2.11.x/templates/#">Template Reference</a>
 * <a href="https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references">List of HTML entities</a>
 * <a href="https://en.wikipedia.org/wiki/Web_colors">Web colors</a>
