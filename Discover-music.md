@@ -15,6 +15,7 @@
 * NPR [Music Radio](https://www.npr.org/music/radio)
 * [Outside Lands](https://www.sfoutsidelands.com/)
 * PBS [American Masters](https://www.pbs.org/wnet/americanmasters/)
+* [Purple Current](https://www.thecurrent.org/listen/purple-current)
 * [Soma FM](https://somafm.com)
 * [Sub Pop Records](https://www.subpop.com/)
 * [The Needle Drop](https://www.theneedledrop.com/)
