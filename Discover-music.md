@@ -17,7 +17,7 @@ Stations
 * NPR [Music](https://www.npr.org/music)
 * NPR [Music Radio](https://www.npr.org/music/radio)
 * [The Needle Drop](https://www.theneedledrop.com/)
-* [New Sounds](https://www.newsounds.org/) &#x2728;
+* [New Sounds](https://www.newsounds.org/)
 * [New Standards](https://www.wnyc.org/shows/new-standards/)
 * [Purple Current](https://www.thecurrent.org/listen/purple-current)
 * [Soma FM](https://somafm.com)
