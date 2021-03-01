@@ -4,9 +4,9 @@ Follow [@mooznax](https://twitter.com/mooznax) for screen caps
 
 :warning: basic [shell](https://en.wikipedia.org/wiki/Shell_(computing)) skills required
 
-:warning: requires [Python 3](https://github.com/siznax/moo/wiki/Contribute) 🐍
-
 ## Install
+
+:warning: requires [Python 3](https://github.com/siznax/moo/wiki/Contribute) 🐍
 
 1. Open a shell and clone ``moo``
 
