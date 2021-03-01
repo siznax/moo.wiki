@@ -21,8 +21,8 @@ Follow [@mooznax](https://twitter.com/mooznax) for screen caps
      $ python3 setup.py
      ```
 
-3. Set ``BASE`` to your music folder (at any level) in
-   <a href="https://github.com/siznax/moo/blob/main/Moo/play/config.py">moo/Moo/play/config.py</a>
+3. Set ``BASE`` to your music folder (at any level) in [config.py](https://github.com/siznax/moo/blob/main/Moo/play/config.py)
+   
 
      ```shell
      $ cd Moo/play
