@@ -49,8 +49,6 @@ $ cd moo
 $ ./play.sh
 ```
 
-Visit http://localhost:5000 in your browser
-
-:sunglasses: Rock on!
+Visit http://localhost:5000 in your browser and Rock On :sunglasses:
 
 :bulb: Pro tip: just keep mashing the ``r`` key (for a random album) until you're happy
