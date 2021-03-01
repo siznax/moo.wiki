@@ -10,6 +10,6 @@ Facet selectors
 
 Album, track selectors
 
+* **/random** - serve random album
 * **/album/&lt;alkey&gt;** - serve audio player with selected album
 * **/track/&lt;num&gt;/&lt;alkey&gt;** - serve audio player with selected track from selected album
-* **/random** - serve random album
