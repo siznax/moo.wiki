@@ -5,6 +5,8 @@ See
 3. [moo/Moo/play/templates/](https://github.com/siznax/moo/tree/main/Moo/play/templates)
 4. [moo/Moo/play/tags.py](https://github.com/siznax/moo/blob/main/Moo/play/tags.py)
 
+These variables should be used as described in our code
+
 * **album** - displays selected album cover, audio controls, tracklist and metadata
 * **artists** - displays artists/count from selected albums
 * **clock** - displays system clock time every second
