@@ -1,4 +1,11 @@
-A source code reference
+The objects below should be used as described in our code:
+
+1. [moo/Moo/play/app.py](https://github.com/siznax/moo/tree/main/Moo/play/app.py)
+2. [moo/Moo/play/lib.py](https://github.com/siznax/moo/tree/main/Moo/play/lib.py)
+4. [moo/Moo/play/tags.py](https://github.com/siznax/moo/blob/main/Moo/play/tags.py)
+3. [moo/Moo/play/templates/](https://github.com/siznax/moo/tree/main/Moo/play/templates)
+
+Base objects
 
 * **app** - python Flask application with default web server
 * **album** - map of album attributes (``dict``)
