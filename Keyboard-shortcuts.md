@@ -11,3 +11,5 @@
 See
 * [moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/audio.js)
 * [moo/Moo/play/static/keyboard.js](https://github.com/siznax/moo/blob/main/Moo/play/static/keyboard.js)
+
+:bulb: Pro tip: just keep mashing the ``r`` key (for a random album) until you're happy
