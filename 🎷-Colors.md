@@ -18,11 +18,11 @@ Basic color classes (``style.css``)
 .pre { background-color: whitesmoke; }
 ```
 
+![light](https://github.com/siznax/moo/raw/main/Moo/img/light.png)
 
 Besides, the basic colors above, default browser fonts and colors are
 used unless you add style to:
 [moo/Moo/play/static/custom.css](https://github.com/siznax/moo/blob/main/Moo/play/static/custom.css)
-
 
 Reserved color classes (used throughout ``moo`` templates)
 
@@ -75,3 +75,5 @@ Example highlight color classes (``custom-dark.css``)
 .clr-b { color: rgb(255,75,161); }
 .clr-c { color: rgb(254,168,252); }
 ```
+
+![custom-dark](https://github.com/siznax/moo/raw/main/Moo/img/dark.png)
