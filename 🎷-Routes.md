@@ -1,3 +1,5 @@
+A goal here is to maintain a [RESTful API](https://restfulapi.net/)
+
 * **/** - serve all albums, artists, and genres
 * **/base** - serve list of album directories (index keys)
 
