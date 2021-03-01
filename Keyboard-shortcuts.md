@@ -1,13 +1,12 @@
-* ``0`` play track 10
 * ``1-9`` play track 1-9
-* ``n`` play next track
-* ``p`` play previous track
-* ``r`` go to random _album_
-* ``t`` play random _track_
-* ``up`` play previous track
-* ``down`` play next track
-* ``right`` play next track
-* ``left`` play previous track
+* ``n`` play next track :next_track_button:
+* ``p`` play previous track :previous_track_button:
+* ``r`` go to random _album_ :game_die:
+* ``t`` play random _track_ :game_die:
+* ``up`` play previous track :previous_track_button:
+* ``down`` play next track :next_track_button:
+* ``right`` play next track :next_track_button:
+* ``left`` play previous track :previous_track_button:
 
 See
 * [moo/Moo/play/static/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/audio.js)
