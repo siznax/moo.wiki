@@ -51,6 +51,6 @@ $ ./play.sh
 
 Visit http://localhost:5000 in your browser
 
-😎 Rock on!
+:sunglasses: Rock on!
 
 :bulb: Pro tip: just keep mashing the ``r`` key (for a random album) until you're happy
