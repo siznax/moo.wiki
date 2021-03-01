@@ -1,5 +1,7 @@
 🔮 Hidden under the _tracklist_
 
+These are "deep links" that take you to results for the artist or album as appropriate
+
 * [Discogs] Go to <a href="https://discogs.com/" target="_blank">Discogs</a> album(s)
 * [Genius.com] Go to <a href="https://genius.com/" target="_blank">Genius.com</a> lyrics
 * [Internet Archive] Go to <a href="https://archive.org/" target="_blank">Internet Archive</a> search results
