@@ -2,4 +2,4 @@
 * Windows :sos:
 * Linux :sos:
 
-See [#18](https://github.com/siznax/moo/issues/18)
+See Issue [#18](https://github.com/siznax/moo/issues/18)
