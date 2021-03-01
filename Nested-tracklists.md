@@ -1,4 +1,4 @@
-:warning: Experimental feature
+:warning: Experimental feature. See Issue #5
 
 Some progress here. The screenshot below shows that the first piece is missing the fourth movement, "4. Allegro Moderato, Presto". This is probably because I'm trying to do too much in one pass over the titles, or I'm tired of looking at this problem right now. 
 
