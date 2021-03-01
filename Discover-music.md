@@ -31,6 +31,7 @@
 
 Internet Archive
 
+* [Audiophile CD Collection](https://archive.org/details/acdc)
 * [eTree](https://archive.org/details/etree) - Live Music Archive
 * [The High Fidelity Emporium and Orchestrion](https://archive.org/details/hifidelity)
 * [Internet records](https://archive.org/details/what_cd)
