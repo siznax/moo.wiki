@@ -1,3 +1,9 @@
+:warning: basic [shell](https://en.wikipedia.org/wiki/Shell_(computing)) skills required
+
+:warning: some [git](https://git-scm.com/doc) skills required
+
+:warning: [Python 3](https://github.com/siznax/moo/wiki/Contribute) 🐍 required
+
 ```shell
 $ which python3
 /usr/local/bin/python3
