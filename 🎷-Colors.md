@@ -1,6 +1,6 @@
-See [moo/Moo/play/static/style.css](https://github.com/siznax/moo/blob/main/Moo/play/static/style.css)
+### Basic color classes
 
-Basic color classes (``style.css``)
+See [moo/Moo/play/static/style.css](https://github.com/siznax/moo/blob/main/Moo/play/static/style.css)
 
 ```css
 .bg { background-color: lavender }
@@ -20,6 +20,8 @@ Basic color classes (``style.css``)
 
 ![light](https://github.com/siznax/moo/raw/main/Moo/img/light.png)
 
+### Custom color classes
+
 Besides, the basic colors above, default browser fonts and colors are
 used unless you add style to:
 [moo/Moo/play/static/custom.css](https://github.com/siznax/moo/blob/main/Moo/play/static/custom.css)
@@ -29,8 +31,11 @@ Reserved color classes (used throughout ``moo`` templates)
 * ``.bg-*`` element ``background-color:`` classes
 * ``.clr-*`` font ``color:`` classes
 
+### Custom color example
 
-Example custom color classes (``custom-dark.css``)
+See [moo/Moo/play/static/custom-dark.css](https://github.com/siznax/moo/blob/main/Moo/play/static/custom-dark.css)
+
+Custom basic colors
 
 ```css
 /*
@@ -56,7 +61,7 @@ Example custom color classes (``custom-dark.css``)
 .clr-5 { color: rgb(227,227,227); }
 ```
 
-Example highlight color classes (``custom-dark.css``)
+Custom highlight colors
 
 ```css
 /*
