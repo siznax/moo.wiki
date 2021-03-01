@@ -1,6 +1,6 @@
 🎷 ``moo`` is a simple and powerful browser music player for everyone. [Why?](https://github.com/siznax/moo/wiki/Why)
 
-Follow [@mooznax](https://twitter.com/mooznax) for screen caps
+Follow [@mooznax](https://twitter.com/mooznax) for ``moo`` fun
 
 ## Install
 
