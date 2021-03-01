@@ -44,4 +44,4 @@ Internet Archive
 * [Unlocked Recordings](https://archive.org/details/unlockedrecordings)
 * [Vinyl records](https://archive.org/search.php?query=subject%3A%22vinyl+records%22&sort=-week)
 
-:bulb: Pro tip: just keep mashing the ``r`` key (for a random album) until you're happy
+:saxophone: Pro tip: just keep mashing the ``r`` key (for a random album) until you're happy
