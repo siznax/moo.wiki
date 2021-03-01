@@ -4,7 +4,7 @@ Follow [@mooznax](https://twitter.com/mooznax) for ``moo`` fun
 
 ## Install
 
-:warning: basic [shell](https://en.wikipedia.org/wiki/Shell_(computing)) skills required
+:warning: Basic [shell](https://en.wikipedia.org/wiki/Shell_(computing)) skills required
 
 :warning: [Python 3](https://github.com/siznax/moo/wiki/Contribute) 🐍 required
 
@@ -51,4 +51,4 @@ $ ./play.sh
 
 Visit http://localhost:5000 in your browser and rock on :sunglasses:
 
-:bulb: Pro tip: just keep mashing the ``r`` key (for a random album) until you're happy
+:bulb: Pro-tip: Just keep mashing the ``r`` key (for a random album) until you're happy
