@@ -6,6 +6,8 @@ Follow [@mooznax](https://twitter.com/mooznax) for screen caps
 
 :warning: requires [Python 3](https://github.com/siznax/moo/wiki/Contribute) 🐍
 
+:bulb: Pro tip: just keep mashing the ``r`` (random album) key until you're happy
+
 ## Install
 
 1. Open a shell and clone ``moo``
