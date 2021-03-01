@@ -1,5 +1,9 @@
-See 
-<a href="https://github.com/siznax/moo/tree/main/Moo/play/templates">moo/Moo/play/templates/</a>
+See
+
+1. [moo/Moo/play/app.py](https://github.com/siznax/moo/tree/main/Moo/play/app.py)
+2. [moo/Moo/play/app.py](https://github.com/siznax/moo/tree/main/Moo/play/lib.py)
+3. [moo/Moo/play/templates/](https://github.com/siznax/moo/tree/main/Moo/play/templates)
+4. [moo/Moo/play/tags.py](https://github.com/siznax/moo/blob/main/Moo/play/tags.py)
 
 * **album** - displays selected album cover, audio controls, tracklist and metadata
 * **artists** - displays artists/count from selected albums
@@ -11,10 +15,6 @@ See
 * **index** - displays header and selected albums
 * **metadata** - displays table of _normalized_ media tags for current track
 * **tracklist** - displays table of _normalized_ media tags for current track
-
-See
-[moo/Moo/play/tags.py](https://github.com/siznax/moo/blob/main/Moo/play/tags.py)
-for _normalized_ media tag definitions 
 
 Buttons
 
