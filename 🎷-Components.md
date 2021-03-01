@@ -1,11 +1,6 @@
-See
+Visual components map to [Jinja](https://jinja.palletsprojects.com/) templates.
 
-1. [moo/Moo/play/app.py](https://github.com/siznax/moo/tree/main/Moo/play/app.py)
-2. [moo/Moo/play/app.py](https://github.com/siznax/moo/tree/main/Moo/play/lib.py)
-3. [moo/Moo/play/templates/](https://github.com/siznax/moo/tree/main/Moo/play/templates)
-4. [moo/Moo/play/tags.py](https://github.com/siznax/moo/blob/main/Moo/play/tags.py)
-
-These variables should be used as described in our code
+See [moo/Moo/play/templates/](https://github.com/siznax/moo/tree/main/Moo/play/templates)
 
 * **album** - displays selected album cover, audio controls, tracklist and metadata
 * **artists** - displays artists/count from selected albums
