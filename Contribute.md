@@ -2,6 +2,8 @@
 
 :warning: some [git](https://git-scm.com/doc) skills required
 
+* See [Forking projects](https://guides.github.com/activities/forking/)
+
 :warning: [Python 3](https://github.com/siznax/moo/wiki/Contribute) 🐍 required
 
 ```shell
