@@ -1,6 +1,6 @@
-:warning: basic [shell](https://en.wikipedia.org/wiki/Shell_(computing)) skills required
+:warning: Basic [shell](https://en.wikipedia.org/wiki/Shell_(computing)) skills required
 
-:warning: some [git](https://git-scm.com/doc) skills required
+:warning: Some [git](https://git-scm.com/doc) skills required
 
 * See [Forking projects](https://guides.github.com/activities/forking/)
 
