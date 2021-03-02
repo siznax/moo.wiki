@@ -1,4 +1,4 @@
-:bulb: ProTip! Mash the ``r`` key (for a random album) until you're happy
+:bulb: **ProTip!** Mash the ``r`` key (for a random album) until you're happy
 
 Your local libraries and PBS
 
