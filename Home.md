@@ -51,4 +51,4 @@ $ ./play.sh
 
 Visit http://localhost:5000 in your browser and rock on :sunglasses:
 
-:bulb: Pro-tip: Keep mashing the ``r`` key (for a random album) until you're happy
+:bulb: **ProTip!** Mash the ``r`` key (for a random album) until you're happy
