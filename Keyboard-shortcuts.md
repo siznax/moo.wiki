@@ -1,5 +1,3 @@
-:bulb: **ProTip!** Mash the ``r`` key (for a random album) until you're happy
-
 * ``1-9`` play track n
 * ``n`` play **next** track
 * ``p`` play **previous** track
@@ -9,6 +7,8 @@
 * ``down`` play **next** track
 * ``right`` play **next** track
 * ``left`` play **previous** track
+
+:bulb: **ProTip!** Mash the ``r`` key (for a random album) until you're happy
 
 See
 * [moo/Moo/play/static/js/audio.js](https://github.com/siznax/moo/blob/main/Moo/play/static/js/audio.js)
