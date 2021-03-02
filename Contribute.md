@@ -17,7 +17,7 @@ to learn how to properly install Python 3.
 
 ### Linux
 
-TBD—but should be a lot like Mac OS X (which is [a unix-like OS](https://en.wikipedia.org/wiki/Darwin_(operating_system)))
+TBD—but should be a lot like Mac OS X (which is [unix-like](https://en.wikipedia.org/wiki/Darwin_(operating_system)))
 
 
 ### Mac OS X
