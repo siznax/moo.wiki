@@ -104,3 +104,11 @@ to learn how to properly install Python 3.
      $ workon moo
      [moo]$ 
      ```
+
+### Windows
+
+TBD
+
+### Linux
+
+TBD—but should be a lot like Mac OS X (which is [a unix-like OS](https://en.wikipedia.org/wiki/Darwin_(operating_system)))
