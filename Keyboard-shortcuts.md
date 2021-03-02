@@ -1,4 +1,4 @@
-:bulb: Pro tip: just keep mashing the ``r`` key (for a random album) until you're happy
+:bulb: ProTip! Mash the ``r`` key (for a random album) until you're happy
 
 * ``1-9`` play track n
 * ``n`` play **next** track
