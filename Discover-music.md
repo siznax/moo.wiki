@@ -1,4 +1,4 @@
-:bulb: Pro-tip: Keep mashing the ``r`` key (for a random album) until you're happy
+:bulb: ProTip! Keep mashing the ``r`` key (for a random album) until you're happy
 
 Your local libraries and PBS
 
@@ -52,7 +52,3 @@ Internet Archive
 * [Recycled Records](https://archive.org/details/recycledrecords)
 * [Unlocked Recordings](https://archive.org/details/unlockedrecordings)
 * [Vinyl records](https://archive.org/search.php?query=subject%3A%22vinyl+records%22&sort=-week)
-
-Artists
-
-* [The Funk](https://georgeclinton.com/news/)
