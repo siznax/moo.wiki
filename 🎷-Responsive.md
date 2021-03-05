@@ -1,0 +1,11 @@
+> _Of course we will have a React branch._
+
+Currently, ``moo`` comes in two flavors:
+
+1. Default (assumes landscape)
+2. ``.small``(full-width cover image, any height)
+
+See:
+
+* [moo/Moo/play/static/album.css](https://github.com/siznax/moo/blob/main/Moo/play/static/album.css)
+* [moo/Moo/play/templates/album.html](https://github.com/siznax/moo/blob/main/Moo/play/templates/album.html)
