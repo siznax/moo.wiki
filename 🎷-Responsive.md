@@ -1,3 +1,5 @@
+See https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design
+
 Currently, ``moo`` comes in two flavors:
 
 1. Default (assumes landscape)
