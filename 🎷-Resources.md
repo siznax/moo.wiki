@@ -14,7 +14,8 @@ Further reading
 * Jinja <a href="https://jinja.palletsprojects.com/en/2.11.x/templates/#">Template Reference</a>
 * <a href="https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references">List of HTML entities</a>
 * MDN
-    - <a href="https://developer.mozilla.org/en-US/docs/Web/Guide/Audio_and_video_delivery/Cross-browser_audio_basics">Cross-browser audio basics</a>
+    - [Cross-browser audio basics](https://developer.mozilla.org/en-US/docs/Web/Guide/Audio_and_video_delivery/Cross-browser_audio_basics)
+    - [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/)
     - <a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design">Responsive design</a>
     - <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Text/Wrapping_Text">Wrapping and breaking text</a>
     - <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API">Web Audio API</a>
