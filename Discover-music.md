@@ -16,6 +16,7 @@ Stations
 * [KEXP](https://kexp.org) Seattle
 * NPR [Music](https://www.npr.org/music)
 * NPR [Music Radio](https://www.npr.org/music/radio)
+* NPR [World Cafe](https://www.npr.org/sections/world-cafe/)
 * [The Needle Drop](https://www.theneedledrop.com/)
 * [New Sounds](https://www.newsounds.org/)
 * [New Standards](https://www.wnyc.org/shows/new-standards/)
