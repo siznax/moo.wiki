@@ -21,7 +21,7 @@
 
 ## Start ``moo``
 
-Run [moo/play.sh](https://github.com/siznax/moo/blob/main/start.sh)
+Run [moo/start.sh](https://github.com/siznax/moo/blob/main/start.sh)
 
 ```shell
 $ cd moo
