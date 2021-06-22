@@ -1,4 +1,4 @@
-🎷 ``moo`` is a simple and powerful browser music player for everyone. [Why?](https://github.com/siznax/moo/wiki/Why)
+🎷 ``moo`` is a simple and powerful browser music player for everyone.
 
 ## Install
 
@@ -21,11 +21,11 @@
 
 ## Start ``moo``
 
-Run [moo/play.sh](https://github.com/siznax/moo/blob/main/play.sh)
+Run [moo/play.sh](https://github.com/siznax/moo/blob/main/start.sh)
 
 ```shell
 $ cd moo
-$ ./play.sh
+$ ./start.sh
 ```
 
 Visit http://localhost:5000 in your browser and rock on :sunglasses:
