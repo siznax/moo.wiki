@@ -8,4 +8,4 @@
 * ``right`` play **next** track
 * ``left`` play **previous** track
 
-:bulb: **ProTip!** Mash the ``r`` key (for a random album) until you're happy
+:bulb: **ProTip!** Mash the ``r`` key (for a random album)
