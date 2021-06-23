@@ -16,7 +16,7 @@
 .pre { background-color: whitesmoke; }
 ```
 
-![light](https://github.com/siznax/moo/raw/main/Moo/img/light.png)
+![light](https://raw.githubusercontent.com/siznax/moo-img/main/moo%20light.png)
 
 See [moo/Moo/play/static/style.css](https://github.com/siznax/moo/blob/main/Moo/play/static/style.css)
 
@@ -79,6 +79,6 @@ Custom highlight colors
 .clr-c { color: rgb(254,168,252); }
 ```
 
-![custom-dark](https://github.com/siznax/moo/raw/main/Moo/img/dark.png)
+![custom-dark](https://raw.githubusercontent.com/siznax/moo-img/main/moo%20dark.png)
 
 See [moo/Moo/play/static/custom-dark.css](https://github.com/siznax/moo/blob/main/Moo/play/static/custom-dark.css)
