@@ -4,4 +4,4 @@ Some progress here. The screenshot below shows that the first piece is missing t
 
 See [moo/Moo/play/lib.prefixed](https://github.com/siznax/moo/blob/main/Moo/play/lib.py#L120) for details.
 
-![nested tracklist](https://raw.githubusercontent.com/siznax/moo/main/Moo/img/prefixed.png)
+![nested tracklist](https://raw.githubusercontent.com/siznax/moo-img/main/moo%20prefixed.png)
